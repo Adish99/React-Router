@@ -3,6 +3,7 @@ import styles from"./movies.module.css";
 
 export const MoviesDetail=()=>{
  const moviesData=useLoaderData();
+ console.log(moviesData);
  const {Actor,Poster,Title,imdbRating,Year,Plot,BoxOffice,imdbID}=moviesData;
     return(
         <>
